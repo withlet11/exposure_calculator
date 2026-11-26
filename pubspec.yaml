@@ -43,6 +43,8 @@ dependencies:
 
   shared_preferences: any # ^2.4.27
 
+  material_ui: any
+  cupertino_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter
